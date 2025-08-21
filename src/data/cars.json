@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "Luxury EV One",
+    "price": "$95,000",
+    "img": "/store/st15.png"
+  },
+  {
+    "id": 2,
+    "name": "Hyperdrive 9X",
+    "price": "$120,000",
+    "img": "./store/st8.png"
+  },
+  {
+    "id": 3,
+    "name": "Grand Touring S",
+    "price": "$150,000",
+    "img": "./store/st13.png"
+  },
+  {
+    "id": 4,
+    "name": "Thrill EV Concept",
+    "price": "$180,000",
+    "img": "./store/st11.png"
+  },
+  {
+    "id": 5,
+    "name": "Sport Coupe XR ",
+    "price": "$210,000",
+    "img": "./store/st2.png"
+  },
+  {
+    "id": 6,
+    "name": "Carbon Edition GT",
+    "price": "$165,000",
+    "img": "./store/st3.png"
+  },
+  {
+    "id": 7,
+    "name": "Phantom Luxe",
+    "price": "$250,000",
+    "img": "./store/st1.png"
+  },
+  {
+    "id": 8,
+    "name": "Velocity EV-R",
+    "price": "$140,000",
+    "img": "./store/st14.png"
+  },
+  {
+    "id": 9,
+    "name": "Aero X Hypercar",
+    "price": "$320,000",
+    "img": "./store/st17.png"
+  }
+]

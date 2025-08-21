@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+.hero{
+    background-image: url(./images/carbg.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+@media (max-width:660px) {
+  .hero{
+    background-image: url(./images/mobilecover.png);
+
+  }
+  
+}
+body::-webkit-scrollbar {
+  display: none;
+}
+
+.luxury-heading {
+  font-weight: 900;
+  text-transform: uppercase;
+  color: transparent;
+  -webkit-text-stroke: 1px white;
+  text-align: center;
+
+  letter-spacing: 5px;
+  line-height: 1.2;
+}
