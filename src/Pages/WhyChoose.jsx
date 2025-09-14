@@ -49,7 +49,7 @@ export default function WhyChoose() {
                     className="text-5xl md:text-6xl font-extrabold mt-10 text-center tracking-wide"
                 >
                     Why Choose{" "}
-                    <span className="bg-gradient-to-r from-[#f2b6be] via-[#FF6B81] to-[#ffffff] bg-clip-text text-transparent">
+                    <span className="bg-gradient-to-r from-[#ffffff] via-[#FF6B81] to-[#ffffff] bg-clip-text text-transparent">
                         Luxury Thrills
                     </span>
                     ?

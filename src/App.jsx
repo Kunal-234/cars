@@ -6,7 +6,6 @@ import Store from './Pages/Store'
 import Booking from './Pages/Booking'
 import Contact from './Pages/Contact'
 import About from './Pages/About'
-import Footer from './Components/Footer'
 import Register from './Pages/Register'
 
 const App = () => {
