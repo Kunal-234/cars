@@ -7,7 +7,6 @@ export default function About() {
             <Navbar />
             <div className=" text-white px-6 md:px-20 py-12">
 
-            
                 <motion.div
                     initial={{ opacity: 0, y: -40 }}
                     animate={{ opacity: 1, y: 0 }}
